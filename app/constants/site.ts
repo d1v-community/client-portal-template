@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -214,6 +224,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Model clients, projects, milestones, and uploads",
       "Map successful payments to active portal accounts",
       "Replace placeholder blocks with project dashboards"
+    ]
+  },
+  "login": {
+    "eyebrow": "Client portal access",
+    "title": "Let clients enter a service workspace that feels tied to the engagement.",
+    "description": "Sign in to review milestones, files, approvals, and support updates from one secure room.",
+    "audience": "Agencies, service teams, and paying client accounts",
+    "emailLabel": "Client email",
+    "emailPlaceholder": "client@company.com",
+    "emailHint": "Use the email attached to your portal account or active retainer.",
+    "trustPoints": [
+      "Project visibility, file delivery, and approvals stay in one client-facing login.",
+      "The account entry can reflect premium tiers, retainers, and seat access cleanly.",
+      "Clients move from payment into active project rooms without email sprawl."
     ]
   },
   "heroMetrics": [
